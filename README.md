@@ -20,7 +20,7 @@ Before Corrobo I spent 2.5 years as a data scientist at a Singapore bank, workin
 
 **Contributions upstream**
 
-- [Presidio](https://github.com/data-privacy-stack/presidio/pull/2478): Malaysian MyKad recognizer
-- [invoice2data](https://github.com/invoice-x/invoice2data/pull/806): IBAN type with mod-97 check
+- [invoice2data](https://github.com/invoice-x/invoice2data/pull/806): IBAN type with mod-97 check (merged)
+- [Presidio](https://github.com/data-privacy-stack/presidio/pull/2478): Malaysian MyKad recognizer (under review)
 
 **Elsewhere:** [website](https://lonewarrior96.github.io) · vaibhavda@corrobo.ai
