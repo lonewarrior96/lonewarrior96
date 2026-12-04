@@ -15,6 +15,7 @@ Before Corrobo I spent 2.5 years as a data scientist at a Singapore bank, workin
 | Project | What it does |
 |---|---|
 | [finsieve](https://github.com/lonewarrior96/finsieve) | Bank statements and invoices to JSON on your own machine: local OCR + a small local model, every value cited to its page and box, with sum checks. |
+| [quadscore](https://github.com/lonewarrior96/quadscore) | Scores OCR engines on document pages: box and polygon IoU, word accuracy, reading order, and how much each loses when the page is tilted. |
 | [sqlite-audit-chain](https://github.com/lonewarrior96/sqlite-audit-chain) | Tamper-evident, hash-chained audit log for SQLite. Zero dependencies, 100% test coverage, safe with many writer processes. |
 | [ml-from-scratch](https://github.com/lonewarrior96/ml-from-scratch) | ML and deep-learning building blocks in NumPy and PyTorch, each tested against a trusted reference. |
 | [ilp-rl](https://github.com/lonewarrior96/ilp-rl) | Inductive logic programming plus reinforcement learning: an agent that learns readable rules and plans with them. |
