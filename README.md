@@ -2,7 +2,7 @@
 
 I build AI for compliance in Indian banking. Founder of **[Corrobo](https://corrobo.ai)**: models that read KYC documents, screen names against sanctions and PEP lists, and help analysts investigate cases, on the bank's own hardware.
 
-Before Corrobo I spent 2.5 years as a data scientist at a Singapore bank, working on name screening, transaction monitoring and document AI. Master of Computing in AI at NUS on the OCBC AI scholarship.
+Before Corrobo I spent 2.5 years as a data scientist at a Singapore bank, working on name screening, transaction monitoring and document AI. Master of Computing in AI at NUS on an AI scholarship from a leading Singapore bank.
 
 **What I work on**
 
@@ -22,7 +22,13 @@ Before Corrobo I spent 2.5 years as a data scientist at a Singapore bank, workin
 
 **Contributions upstream**
 
-- [invoice2data](https://github.com/invoice-x/invoice2data/pull/806): IBAN type with mod-97 check (merged)
-- [Presidio](https://github.com/data-privacy-stack/presidio/pull/2478): Malaysian MyKad recognizer (under review)
+Merged:
+- [docTR #2258](https://github.com/mindee/doctr/pull/2258): layout regions follow `export_as_straight_boxes`, one geometry rule per page ([write-up](https://lonewarrior96.github.io/blog/doctr-changes-requested-to-merged/))
+- [vidyut #276](https://github.com/ambuda-org/vidyut/pull/276): Sanskrit transliteration keeps a vowel mark before an independent vowel, so "sāī" becomes साई ([write-up](https://lonewarrior96.github.io/blog/vidyut-sai-became-si/))
+- [invoice2data #806](https://github.com/invoice-x/invoice2data/pull/806): IBAN field type with mod-97 check ([write-up](https://lonewarrior96.github.io/blog/invoice2data-iban-one-character-short/))
 
-**Elsewhere:** [website](https://lonewarrior96.github.io) · vaibhavda@corrobo.ai
+In review:
+- [RapidOCR #792](https://github.com/RapidAI/RapidOCR/pull/792): `rapidocr benchmark` command to measure OCR speed
+- [Presidio #2478](https://github.com/data-privacy-stack/presidio/pull/2478): Malaysian MyKad recognizer
+
+**Elsewhere:** [website](https://lonewarrior96.github.io) · [blog](https://lonewarrior96.github.io/blog/) · vaibhavda@corrobo.ai
